@@ -1,3 +1,0 @@
-1. [**markdown.mustache** output sample](https://github.com/kongchen/swagger-maven-plugin/wiki/Sample.markdown)
-2. [**strapdown.html.mustache** output sample](http://htmlpreview.github.io/?https://raw.github.com/kongchen/swagger-maven-plugin/master/GeneratedSamples/apidoc.strapdown.html)
-3. [**html.mustache** output sample](http://htmlpreview.github.io/?https://raw.github.com/kongchen/swagger-maven-plugin/master/GeneratedSamples/apidoc.html)
