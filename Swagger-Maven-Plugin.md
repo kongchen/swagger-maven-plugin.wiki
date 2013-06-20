@@ -1,4 +1,5 @@
 
+This plugin helps you **generate API documents** in build phase according to [customized output templates](https://github.com/kongchen/swagger-maven-plugin/wiki/Document-Templates).
 
 # Why this plugin
 
