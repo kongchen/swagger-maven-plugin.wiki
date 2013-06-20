@@ -1,6 +1,3 @@
-# Swagger Maven Plugin [![Build Status](https://travis-ci.org/kongchen/swagger-maven-plugin.png)](https://travis-ci.org/kongchen/swagger-maven-plugin)
-This plugin helps you **generate API documents** in build phase according to [customized output templates](https://github.com/kongchen/swagger-maven-plugin/wiki/Document-Templates).
-
 # Usage
 
 ```xml
@@ -59,8 +56,7 @@ This plugin helps you **generate API documents** in build phase according to [cu
 </project>
 ```
 
-
-> - One ```apiSource``` can be considered as a set of APIs for one ```apiVersion``` in API's ```basePath```.
+- One ```apiSource``` can be considered as a set of APIs for one ```apiVersion``` in API's ```basePath```.
 - Java classes containing Swagger's annotation ```@Api```, or Java packages containing those classes can be configured in ```locations```, using ```;``` as the delimiter.
 - ```outputTemplate``` is the path of the mustache template file.
 - ```outputPath``` is the path of your output file.
@@ -69,9 +65,4 @@ This plugin helps you **generate API documents** in build phase according to [cu
 
 You can specify several ```apiSources``` with different api versions and base paths.
 
-# About the template file
-See [this page](https://github.com/kongchen/swagger-maven-plugin/wiki/Document-Templates) for more details.
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/8e57158a366298512499affc8b585976 "githalytics.com")](http://githalytics.com/kongchen/swagger-maven-plugin)
-
-# More details
-Check out this [wiki](https://github.com/kongchen/swagger-maven-example) to see how this happens.
+# [More details](https://github.com/kongchen/swagger-maven-plugin/wiki/Swagger-Maven-Plugin)
