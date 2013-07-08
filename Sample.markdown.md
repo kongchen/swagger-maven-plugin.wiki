@@ -6,9 +6,9 @@
 ## Api Version: 0.2
 
 ## Resources
-### 1. /user
+### 1. /usha
 #### Overview
-Operations about user
+information about usha
 
 #### 1.1.1 createUsersWithArrayInput
 **POST** `/user.{format}/createWithArray`
